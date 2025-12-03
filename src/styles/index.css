@@ -1,11 +1,47 @@
-/* 
+/* index.css: estilos globales sencillos para mejorar la apariencia */
+:root{
+  --bg-1: #f8fafc; /* light */
+  --bg-2: #eef2ff; /* subtle gradient */
+  --text: #0f172a;
+}
 
-    You can write your own styles here...
-    
-    
-    ...Or you can use the import command to include 
-    other sylesheets into your bunde as well, e.j:
-    
-    import 'relative/path/to/stylesheet.scss';
+html, body, #root {
+  height: 100%;
+}
 
-*/
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  color: var(--text);
+  background: linear-gradient(135deg, var(--bg-1), var(--bg-2));
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Contenedor principal para centrar contenido verticalmente si lo deseas */
+.app-center {
+  min-height: calc(100vh - 120px); /* ajusta si tienes navbar/footer */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  box-sizing: border-box;
+}
+
+/* Estilos complementarios para encabezados si los usas */
+.h1-main {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  text-align: center;
+}
+
+/* Pequeños ajustes responsive */
+@media (max-width: 480px) {
+  .counter-display {
+    font-size: 2.4rem;
+    min-width: 100px;
+  }
+  .counter-card {
+    padding: 1.25rem;
+  }
+}
